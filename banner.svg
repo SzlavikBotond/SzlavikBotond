@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Villamosmérnök-hallgató – BME VIK">
-  <title>Villamosmérnök-hallgató – BME VIK</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Szia, Botond vagyok! – BME VIK">
+  <title>Szia, Botond vagyok! – BME VIK</title>
   <defs>
     <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
       <circle cx="1" cy="1" r="1" fill="#94A3B8" fill-opacity="0.16"/>
@@ -70,7 +70,7 @@
 
   <!-- szöveg -->
   <text class="m" x="72" y="86" font-size="15" fill="#94A3B8" letter-spacing=".3">// BME · Villamosmérnöki és Informatikai Kar</text>
-  <text class="t" x="70" y="146" font-size="50" font-weight="700" fill="#F1F5F9" letter-spacing="-1">Villamosmérnök-hallgató<tspan class="cursor" fill="#2DD4BF">_</tspan></text>
+  <text class="t" x="70" y="146" font-size="50" font-weight="700" fill="#F1F5F9" letter-spacing="-1">Szia, Botond vagyok!<tspan class="cursor" fill="#2DD4BF">_</tspan></text>
   <text class="t" x="72" y="186" font-size="18" fill="#CBD5E1">Beágyazott rendszerek, IoT és szoftver, a hardvertől a kódig.</text>
 
   <g class="m" font-size="13" text-anchor="middle">
