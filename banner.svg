@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Szia, Botond vagyok! – BME VIK">
-  <title>Szia, Botond vagyok! – BME VIK</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Hi, I’m Botond – welcome to my page">
+  <title>Hi, I’m Botond – welcome to my page</title>
   <defs>
     <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
       <circle cx="1" cy="1" r="1" fill="#94A3B8" fill-opacity="0.16"/>
@@ -34,7 +34,7 @@
   <rect width="1280" height="320" fill="#0B1220"/>
   <rect width="1280" height="320" fill="url(#dots)"/>
 
-  <!-- áramkör -->
+  <!-- circuit -->
   <g transform="translate(660 0)">
     <path class="trace" d="M170 70 H260 L300 110 H460 L500 70 H620"/>
     <path class="trace" d="M200 160 H330 L360 130 H620" opacity=".35"/>
@@ -60,7 +60,7 @@
       <circle class="node n3" cx="220" cy="250" r="4"/>
     </g>
 
-    <!-- mini oszcilloszkóp -->
+    <!-- mini oscilloscope -->
     <rect x="470" y="190" width="84" height="44" rx="6" fill="#0F1A2E" stroke="#F5B556" stroke-width="2"/>
     <g clip-path="url(#scope)">
       <path class="wave" fill="none" stroke="#F5B556" stroke-width="2" stroke-linecap="round"
@@ -68,19 +68,21 @@
     </g>
   </g>
 
-  <!-- szöveg -->
-  <text class="m" x="72" y="86" font-size="15" fill="#94A3B8" letter-spacing=".3">// BME · Villamosmérnöki és Informatikai Kar</text>
-  <text class="t" x="70" y="146" font-size="50" font-weight="700" fill="#F1F5F9" letter-spacing="-1">Szia, Botond vagyok!<tspan class="cursor" fill="#2DD4BF">_</tspan></text>
-  <text class="t" x="72" y="186" font-size="18" fill="#CBD5E1">Beágyazott rendszerek, IoT és szoftver, a hardvertől a kódig.</text>
+  <!-- text -->
+  <text class="m" x="72" y="86" font-size="15" fill="#94A3B8" letter-spacing=".3">// welcome to my page</text>
+  <text class="t" x="70" y="146" font-size="50" font-weight="700" fill="#F1F5F9" letter-spacing="-1">Hi, I’m Botond!<tspan class="cursor" fill="#2DD4BF">_</tspan></text>
+  <text class="t" x="72" y="186" font-size="18" fill="#CBD5E1">Hardware tinkerer: embedded systems, IoT and PCBs, from solder to code.</text>
 
   <g class="m" font-size="13" text-anchor="middle">
-    <rect x="72"  y="216" width="92" height="30" rx="15" fill="none" stroke="#5EEAD4" stroke-opacity=".4"/>
-    <text x="118" y="235" fill="#5EEAD4">embedded</text>
-    <rect x="174" y="216" width="52" height="30" rx="15" fill="none" stroke="#5EEAD4" stroke-opacity=".4"/>
-    <text x="200" y="235" fill="#5EEAD4">IoT</text>
-    <rect x="236" y="216" width="60" height="30" rx="15" fill="none" stroke="#5EEAD4" stroke-opacity=".4"/>
-    <text x="266" y="235" fill="#5EEAD4">Java</text>
-    <rect x="306" y="216" width="92" height="30" rx="15" fill="none" stroke="#F5B556" stroke-opacity=".45"/>
-    <text x="352" y="235" fill="#F5B556">Budapest</text>
+    <rect x="72" y="216" width="92" height="30" rx="15" fill="none" stroke="#F5B556" stroke-opacity=".45"/>
+    <text x="118" y="235" fill="#F5B556">hardware</text>
+    <rect x="174" y="216" width="92" height="30" rx="15" fill="none" stroke="#5EEAD4" stroke-opacity=".4"/>
+    <text x="220" y="235" fill="#5EEAD4">embedded</text>
+    <rect x="276" y="216" width="52" height="30" rx="15" fill="none" stroke="#5EEAD4" stroke-opacity=".4"/>
+    <text x="302" y="235" fill="#5EEAD4">IoT</text>
+    <rect x="338" y="216" width="52" height="30" rx="15" fill="none" stroke="#5EEAD4" stroke-opacity=".4"/>
+    <text x="364" y="235" fill="#5EEAD4">PCB</text>
+    <rect x="400" y="216" width="92" height="30" rx="15" fill="none" stroke="#5EEAD4" stroke-opacity=".4"/>
+    <text x="446" y="235" fill="#5EEAD4">Budapest</text>
   </g>
 </svg>
